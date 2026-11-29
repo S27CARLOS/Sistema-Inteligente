@@ -1,0 +1,183 @@
+{
+  "base": {
+    "registros": 19735,
+    "colunas": 29,
+    "nulos": 0,
+    "duplicatas_data": 0,
+    "atributos": 29,
+    "inicio": "2016-01-11 17:00:00",
+    "fim": "2016-05-27 18:00:00"
+  },
+  "divisao": {
+    "treino": 15786,
+    "teste": 3947,
+    "positivos_treino": 2006,
+    "positivos_teste": 435,
+    "inicio_teste": "2016-04-30 08:20:00",
+    "fim_treino": "2016-04-30 08:00:00"
+  },
+  "classificadores": {
+    "Sem redução": {
+      "accuracy": 0.9371674689637699,
+      "precision": 0.8695652173913043,
+      "recall": 0.5057471264367817,
+      "f1": 0.6395348837209303,
+      "ap": 0.7490217366624743,
+      "auc": 0.9223967742780091,
+      "matriz": [
+        [
+          3479,
+          33
+        ],
+        [
+          215,
+          220
+        ]
+      ],
+      "f1_cv": 0.6780568813597384,
+      "parametros": {
+        "classificar__C": 0.1,
+        "classificar__class_weight": null
+      }
+    },
+    "PCA": {
+      "accuracy": 0.9386876108436787,
+      "precision": 0.8534798534798534,
+      "recall": 0.535632183908046,
+      "f1": 0.6581920903954802,
+      "ap": 0.7470004733315874,
+      "auc": 0.9249011598984107,
+      "matriz": [
+        [
+          3472,
+          40
+        ],
+        [
+          202,
+          233
+        ]
+      ],
+      "f1_cv": 0.679820945081868,
+      "parametros": {
+        "classificar__C": 10,
+        "classificar__class_weight": null
+      }
+    },
+    "LDA": {
+      "accuracy": 0.9326070433240435,
+      "precision": 0.6857142857142857,
+      "recall": 0.7172413793103448,
+      "f1": 0.701123595505618,
+      "ap": 0.7569302108331074,
+      "auc": 0.9299132039902599,
+      "matriz": [
+        [
+          3369,
+          143
+        ],
+        [
+          123,
+          312
+        ]
+      ],
+      "f1_cv": 0.6891602840517098,
+      "parametros": {
+        "classificar__C": 0.01,
+        "classificar__class_weight": "balanced"
+      }
+    },
+    "Persistência": {
+      "accuracy": 0.9361540410438307,
+      "precision": 0.7103448275862069,
+      "recall": 0.7103448275862069,
+      "f1": 0.7103448275862069,
+      "ap": 0.7349867920694566,
+      "auc": 0.9264498730133793,
+      "matriz": [
+        [
+          3386,
+          126
+        ],
+        [
+          126,
+          309
+        ]
+      ]
+    },
+    "Maioria": {
+      "accuracy": 0.8897897137066126,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "ap": 0.11021028629338739,
+      "auc": 0.5,
+      "matriz": [
+        [
+          3512,
+          0
+        ],
+        [
+          435,
+          0
+        ]
+      ]
+    }
+  },
+  "vencedor_cv": "LDA",
+  "pca_componentes": 15,
+  "clusters": {
+    "k": 2,
+    "silhueta_cv": {
+      "2": 0.12134912945090548,
+      "3": 0.1132201672367149,
+      "4": 0.06270529629917274,
+      "5": 0.06732062040644834,
+      "6": 0.07142235959181614
+    },
+    "silhueta_teste": null,
+    "silhueta_treino": 0.18578593587098463,
+    "variancia_projecao": 0.5235035519671117,
+    "perfis": {
+      "0": {
+        "n": 3947,
+        "consumo_medio": 96.34405877881936,
+        "luz_media": 1.7506967316949582,
+        "temperatura_externa": 13.633240435774006,
+        "taxa_alto_futuro": 0.11021028629338739
+      }
+    },
+    "contagem_treino": [
+      9116,
+      6670
+    ],
+    "contagem_teste": [
+      3947,
+      0
+    ],
+    "t_externa_por_grupo_treino": [
+      6.650566769050753,
+      4.7683108445777105
+    ],
+    "consumo_por_grupo_treino": [
+      100.31702501096973,
+      94.86506746626686
+    ]
+  },
+  "erros": {
+    "fn_com_atual_baixo": 121,
+    "fp_com_atual_alto": 108,
+    "exemplo_fn": [
+      130.0,
+      290.0
+    ]
+  },
+  "demonstracao": {
+    "data_alvo": "2016-04-30 08:20:00",
+    "consumo_atual_wh": "300",
+    "consumo_seguinte_wh": "370.0",
+    "alto_real": "1",
+    "alto_previsto": "1",
+    "alto_persistencia": "1",
+    "escore_alto": "0.9673295324548657"
+  }
+}
